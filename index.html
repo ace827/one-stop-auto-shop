@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>One Stop Auto Shop | Plymouth, MA | (781) 689-1757</title>
+<meta name="description" content="One Stop Auto Shop at 1 Herring Pond Rd, Plymouth MA. Open 7 days a week. No appointment needed. Frank — Plymouth's most trusted mechanic. Call (781) 689-1757.">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink:    #0f1923;
+  --ink2:   #162230;
+  --ink3:   #1c2d3e;
+  --red:    #dc2626;
+  --red2:   #ef4444;
+  --red3:   #b91c1c;
+  --off:    #f7f8fa;
+  --warm:   #f0f2f5;
+  --border: #e0e4ea;
+  --mid:    #64748b;
+  --dark:   #1e3040;
+  --card:   #f2f4f7;
+  --white:  #ffffff;
+  --shadow: 0 4px 24px rgba(15,25,35,.09);
+  --shadow-lg: 0 12px 48px rgba(15,25,35,.15);
+  --radius: 12px;
+  --radius-sm: 8px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;color:var(--ink);background:var(--white);line-height:1.6;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+button{cursor:pointer;border:none;background:none;font:inherit}
+
+h1,h2,h3,h4{font-family:'Raleway',sans-serif;line-height:1.15;font-weight:800}
+h1{font-size:clamp(2.4rem,5.5vw,4.2rem)}
+h2{font-size:clamp(1.9rem,3.8vw,2.9rem)}
+h3{font-size:clamp(1.1rem,2vw,1.45rem)}
+p{color:#3d4f62;line-height:1.75}
+
+.container{max-width:1180px;margin:0 auto;padding:0 24px}
+.section{padding:96px 0}
+.eyebrow{font-family:'Raleway',sans-serif;font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red);margin-bottom:12px;display:block}
+.text-center{text-align:center}
+.section-sub{font-size:1rem;color:var(--mid);max-width:540px;margin:0 auto 48px}
+
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:6px;font-family:'Raleway',sans-serif;font-weight:700;font-size:.92rem;letter-spacing:.04em;text-transform:uppercase;transition:all .2s;white-space:nowrap}
+.btn-primary{background:var(--red);color:#fff}
+.btn-primary:hover{background:var(--red2);transform:translateY(-2px);box-shadow:0 8px 24px rgba(220,38,38,.35)}
+.btn-outline{border:2px solid rgba(255,255,255,.55);color:#fff}
+.btn-outline:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink2);transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--red3);font-family:'Raleway',sans-serif;font-weight:800}
+.btn-white:hover{background:rgba(255,255,255,.92);transform:translateY(-2px);box-shadow:0 8px 32px rgba(0,0,0,.15)}
+
+.reveal,.rl,.rr{opacity:0;transform:translateY(28px);transition:opacity .6s ease,transform .6s ease}
+.rl{transform:translateX(-36px)}
+.rr{transform:translateX(36px)}
+.reveal.in,.rl.in,.rr.in{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* TOPBAR */
+.topbar{background:var(--ink);padding:9px 0;font-size:.8rem;color:rgba(255,255,255,.6)}
+.topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.topbar-left{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.topbar-item{display:flex;align-items:center;gap:6px}
+.topbar-item svg{opacity:.6;flex-shrink:0}
+.topbar-cta{background:var(--red);color:#fff;padding:6px 16px;border-radius:4px;font-family:'Raleway',sans-serif;font-weight:700;font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;transition:background .2s}
+.topbar-cta:hover{background:var(--red2)}
+
+/* NAV */
+.nav{background:var(--white);position:sticky;top:0;z-index:1000;border-bottom:1px solid var(--border);box-shadow:0 2px 12px rgba(15,25,35,.06)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
+.nav-logo{display:flex;align-items:center;gap:11px;flex-shrink:0}
+.nav-logo-mark{width:42px;height:42px;background:var(--ink);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-logo-name{font-family:'Raleway',sans-serif;font-weight:900;font-size:1rem;color:var(--ink)}
+.nav-logo-city{font-size:.7rem;color:var(--mid);letter-spacing:.06em;text-transform:uppercase;font-weight:500}
+.nav-links{display:flex;align-items:center;gap:2px}
+.nav-link{padding:8px 13px;font-size:.86rem;font-weight:600;color:var(--dark);border-radius:6px;transition:all .15s;font-family:'Raleway',sans-serif}
+.nav-link:hover{background:var(--warm);color:var(--red3)}
+.nav-cta{margin-left:10px}
+.nav-toggle{display:none;flex-direction:column;gap:5px;padding:8px}
+.nav-toggle span{width:23px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s}
+@media(max-width:880px){
+  .nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--white);flex-direction:column;padding:14px;gap:2px;border-bottom:1px solid var(--border);box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-toggle{display:flex}
+  .nav-cta{display:none}
+}
+
+/* HERO */
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden}
+.hero-img{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1920&q=85');background-size:cover;background-position:center 40%}
+.hero-img::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,rgba(15,25,35,.92) 0%,rgba(15,25,35,.68) 55%,rgba(15,25,35,.22) 100%)}
+.hero-content{position:relative;z-index:2;display:grid;grid-template-columns:1fr 348px;gap:48px;align-items:center;padding:80px 0 64px}
+.hero-badge{display:inline-flex;align-items:center;gap:7px;background:rgba(220,38,38,.18);border:1px solid rgba(220,38,38,.35);color:#fca5a5;padding:5px 14px;border-radius:50px;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:18px}
+.hero h1{color:#fff;margin-bottom:18px}
+.hero h1 span{color:#fca5a5}
+.hero-sub{font-size:1.05rem;color:rgba(255,255,255,.75);max-width:520px;margin-bottom:34px;line-height:1.72}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:36px}
+.hero-trust{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.hero-trust-item{display:flex;align-items:center;gap:7px;color:rgba(255,255,255,.6);font-size:.82rem}
+.hero-trust-item svg{color:#fca5a5;flex-shrink:0}
+
+/* HERO CARD */
+.hero-card{background:rgba(255,255,255,.97);border-radius:16px;padding:30px;box-shadow:0 24px 64px rgba(0,0,0,.28)}
+.hero-card-title{font-family:'Raleway',sans-serif;font-size:.98rem;font-weight:800;color:var(--ink);margin-bottom:18px;padding-bottom:12px;border-bottom:2px solid var(--border)}
+.hci{display:flex;align-items:flex-start;gap:11px;margin-bottom:14px}
+.hci-icon{width:36px;height:36px;background:var(--warm);border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--red3)}
+.hci-label{font-size:.7rem;font-weight:700;color:var(--mid);text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}
+.hci-value{font-weight:600;color:var(--ink);font-size:.88rem;line-height:1.45}
+.hc-div{height:1px;background:var(--border);margin:16px 0}
+.hc-stars{display:flex;gap:2px;color:#fbbf24;margin-bottom:4px}
+.hc-rating{font-size:.8rem;color:var(--mid);margin-bottom:16px}
+.open-badge{display:inline-flex;align-items:center;gap:5px;background:#dcfce7;color:#15803d;font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:20px;margin-bottom:16px}
+.open-dot{width:6px;height:6px;background:#15803d;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+@media(max-width:880px){.hero-content{grid-template-columns:1fr}.hero-card{display:none}.hero{min-height:78vh}}
+@media(max-width:580px){.hero-content{padding:56px 0 44px}.hero-actions{flex-direction:column}.hero-actions .btn{justify-content:center}}
+
+/* STATS */
+.stats-band{background:var(--red)}
+.stats-inner{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat-item{padding:30px 20px;text-align:center;border-right:1px solid rgba(255,255,255,.2)}
+.stat-item:last-child{border-right:none}
+.stat-number{font-family:'Raleway',sans-serif;font-size:2.5rem;font-weight:900;color:#fff;line-height:1;margin-bottom:5px}
+.stat-label{font-size:.76rem;font-weight:600;color:rgba(255,255,255,.82);text-transform:uppercase;letter-spacing:.1em}
+@media(max-width:660px){
+  .stats-inner{grid-template-columns:1fr 1fr}
+  .stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.2)}
+  .stat-item:nth-child(odd){border-right:1px solid rgba(255,255,255,.2)}
+}
+
+/* HOW IT WORKS */
+.hiw{background:var(--off)}
+.hiw-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:52px}
+.hiw-card{background:var(--white);border-radius:var(--radius);padding:30px 22px;text-align:center;border:1px solid var(--border);position:relative;overflow:hidden;transition:box-shadow .2s,transform .2s}
+.hiw-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px)}
+.hiw-num{font-family:'Raleway',sans-serif;font-size:3.8rem;font-weight:900;color:var(--red);opacity:.09;position:absolute;top:6px;right:14px;line-height:1;pointer-events:none}
+.hiw-icon{width:54px;height:54px;background:linear-gradient(135deg,var(--red),var(--red3));border-radius:14px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;color:#fff}
+.hiw-card h4{font-size:.98rem;margin-bottom:8px;color:var(--ink)}
+.hiw-card p{font-size:.84rem;color:var(--mid)}
+@media(max-width:780px){.hiw-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.hiw-grid{grid-template-columns:1fr}}
+
+/* SERVICES */
+.services{background:var(--white)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.svc-card{background:var(--card);border-radius:var(--radius);padding:30px 26px;border:1px solid var(--border);transition:all .25s;position:relative;overflow:hidden}
+.svc-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;background:var(--red);transform:scaleY(0);transition:transform .25s;transform-origin:bottom}
+.svc-card:hover{box-shadow:var(--shadow-lg);transform:translateY(-4px);background:var(--white)}
+.svc-card:hover::before{transform:scaleY(1)}
+.svc-icon{width:50px;height:50px;background:var(--ink);border-radius:11px;display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:#fca5a5}
+.svc-card h3{font-size:1.08rem;margin-bottom:9px;color:var(--ink)}
+.svc-card > p{font-size:.84rem;margin-bottom:16px;color:var(--mid)}
+.svc-list{display:flex;flex-direction:column;gap:6px}
+.svc-list li{display:flex;align-items:center;gap:7px;font-size:.8rem;color:var(--dark);font-weight:500}
+.svc-list li svg{color:var(--red);flex-shrink:0}
+@media(max-width:860px){.services-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:540px){.services-grid{grid-template-columns:1fr}}
+
+/* WHY US */
+.why-sec{background:var(--ink);padding:96px 0}
+.why-sec .eyebrow{color:#fca5a5}
+.why-header{text-align:center;margin-bottom:52px}
+.why-header h2{color:#fff;margin-bottom:12px}
+.why-header p{color:rgba(255,255,255,.48);max-width:520px;margin:0 auto}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.why-col{border-radius:var(--radius);padding:34px 30px}
+.why-col-bad{background:rgba(255,255,255,.04);border:1px solid rgba(239,68,68,.18)}
+.why-col-good{background:rgba(220,38,38,.06);border:1px solid rgba(220,38,38,.28)}
+.why-col-title{font-family:'Raleway',sans-serif;font-weight:800;font-size:1.05rem;margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid rgba(255,255,255,.08);display:flex;align-items:center;gap:9px}
+.why-col-bad .why-col-title{color:rgba(239,68,68,.82)}
+.why-col-good .why-col-title{color:#fca5a5}
+.why-items{display:flex;flex-direction:column;gap:13px}
+.why-item{display:flex;align-items:flex-start;gap:11px}
+.w-icon{width:22px;height:22px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
+.why-col-bad .w-icon{background:rgba(239,68,68,.14);color:#ef4444}
+.why-col-good .w-icon{background:rgba(220,38,38,.2);color:#fca5a5}
+.w-text strong{display:block;color:rgba(255,255,255,.88);font-size:.88rem;margin-bottom:2px}
+.w-text span{color:rgba(255,255,255,.44);font-size:.8rem;line-height:1.5}
+@media(max-width:680px){.why-grid{grid-template-columns:1fr}}
+
+/* ABOUT */
+.about{background:var(--off)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-img-wrap{position:relative}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+.about-img img{width:100%;height:460px;object-fit:cover}
+.about-badge{position:absolute;bottom:-18px;right:-18px;background:var(--red);color:#fff;border-radius:var(--radius);padding:20px 24px;text-align:center;box-shadow:0 12px 32px rgba(220,38,38,.38)}
+.about-badge-num{font-family:'Raleway',sans-serif;font-size:1.5rem;font-weight:900;line-height:1.1}
+.about-badge-label{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.07em;opacity:.9}
+.about-content .eyebrow{text-align:left}
+.about-content h2{margin-bottom:14px;text-align:left}
+.about-lead{font-size:1.02rem;color:var(--dark);margin-bottom:26px;line-height:1.75}
+.about-checks{display:flex;flex-direction:column;gap:11px;margin-bottom:30px}
+.acheck{display:flex;align-items:flex-start;gap:11px}
+.acheck-icon{width:24px;height:24px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:#fff}
+.acheck-text strong{display:block;font-weight:700;color:var(--ink);margin-bottom:2px;font-size:.92rem}
+.acheck-text span{color:var(--mid);font-size:.84rem}
+@media(max-width:780px){.about-grid{grid-template-columns:1fr;gap:44px}.about-badge{bottom:14px;right:14px}}
+
+/* REVIEWS */
+.reviews{background:var(--ink2)}
+.reviews .eyebrow{color:#fca5a5}
+.reviews-header{text-align:center;margin-bottom:52px}
+.reviews-header h2{color:#fff;margin-bottom:10px}
+.reviews-header p{color:rgba(255,255,255,.48)}
+.rfeat{background:rgba(255,255,255,.05);border:1px solid rgba(220,38,38,.2);border-radius:var(--radius);padding:38px 42px;margin-bottom:36px;position:relative}
+.rfeat::before{content:'\201C';font-family:'Raleway',sans-serif;font-size:7rem;font-weight:900;color:var(--red);opacity:.14;position:absolute;top:-12px;left:22px;line-height:1;pointer-events:none}
+.rfeat-text{font-size:1.18rem;color:rgba(255,255,255,.88);line-height:1.75;margin-bottom:22px;font-style:italic;max-width:720px}
+.rfeat-author{display:flex;align-items:center;gap:13px}
+.rfeat-av{width:46px;height:46px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center;font-family:'Raleway',sans-serif;font-weight:800;color:#fff;font-size:1rem}
+.rfeat-info strong{color:#fff;display:block;font-size:.92rem}
+.rfeat-info span{color:rgba(255,255,255,.4);font-size:.78rem}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius-sm);padding:22px}
+.rev-stars{display:flex;gap:2px;color:#fbbf24;margin-bottom:11px}
+.rev-text{font-size:.84rem;color:rgba(255,255,255,.68);line-height:1.7;margin-bottom:15px}
+.rev-author{display:flex;align-items:center;gap:9px}
+.rev-av{width:34px;height:34px;border-radius:50%;background:rgba(220,38,38,.22);display:flex;align-items:center;justify-content:center;font-family:'Raleway',sans-serif;font-weight:700;color:#fca5a5;font-size:.8rem;flex-shrink:0}
+.rev-name{font-size:.8rem;color:rgba(255,255,255,.55);font-weight:600}
+.rev-source{font-size:.72rem;color:rgba(255,255,255,.3)}
+@media(max-width:760px){.reviews-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.reviews-grid{grid-template-columns:1fr}.rfeat{padding:26px 22px}}
+
+/* FAQ */
+.faq{background:var(--white)}
+.faq-list{max-width:800px;margin:52px auto 0;display:flex;flex-direction:column;gap:11px}
+.faq-item{border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden;transition:box-shadow .2s}
+.faq-item.open{box-shadow:var(--shadow)}
+.faq-q{width:100%;text-align:left;padding:18px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;font-family:'Raleway',sans-serif;font-weight:700;font-size:.93rem;color:var(--ink);background:var(--white);transition:background .15s}
+.faq-q:hover{background:var(--warm)}
+.faq-item.open .faq-q{background:var(--warm);color:var(--red3)}
+.faq-chev{width:18px;height:18px;flex-shrink:0;transition:transform .3s;color:var(--red)}
+.faq-item.open .faq-chev{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a-inner{padding:0 22px 18px;font-size:.88rem;color:var(--mid);line-height:1.75;border-top:1px solid var(--border)}
+
+/* SERVICE AREA */
+.service-area{background:var(--off)}
+.area-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start;margin-top:52px}
+.area-map{background:var(--ink);border-radius:var(--radius);overflow:hidden;position:relative;min-height:340px;display:flex;align-items:center;justify-content:center;padding:40px}
+.area-map-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=900&q=80');background-size:cover;background-position:center;opacity:.14}
+.area-map-content{position:relative;z-index:2;text-align:center}
+.area-pin-ring{width:62px;height:62px;background:var(--red);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;color:#fff;box-shadow:0 0 0 12px rgba(220,38,38,.18),0 0 0 24px rgba(220,38,38,.07)}
+.area-map-addr{color:#fff;font-size:1rem;font-weight:700;margin-bottom:5px}
+.area-map-sub{color:rgba(255,255,255,.48);font-size:.82rem}
+.area-hoods{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.area-hood{background:var(--white);border:1px solid var(--border);border-radius:var(--radius-sm);padding:12px 16px;display:flex;align-items:center;justify-content:space-between}
+.area-hood-name{font-weight:700;font-size:.86rem;color:var(--ink)}
+.area-hood-time{font-size:.75rem;color:var(--red3);font-weight:600;background:rgba(220,38,38,.08);padding:2px 8px;border-radius:20px}
+@media(max-width:740px){.area-grid{grid-template-columns:1fr}}
+
+/* CTA BAND */
+.cta-band{background:linear-gradient(135deg,var(--red3) 0%,var(--red) 60%,var(--red2) 100%);padding:72px 0;text-align:center}
+.cta-band h2{color:#fff;margin-bottom:10px}
+.cta-band p{color:rgba(255,255,255,.82);font-size:1rem;margin-bottom:28px}
+.cta-phone{font-family:'Raleway',sans-serif;font-size:clamp(2rem,5vw,3rem);font-weight:900;color:#fff;display:block;margin-bottom:8px}
+.cta-hours{color:rgba(255,255,255,.72);font-size:.86rem;margin-bottom:30px;line-height:1.8}
+.cta-actions{display:flex;justify-content:center;gap:14px;flex-wrap:wrap}
+
+/* CONTACT */
+.contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.hours-table{width:100%;border-collapse:collapse;margin-top:22px}
+.hours-table tr:not(:last-child) td{border-bottom:1px solid var(--border)}
+.hours-table td{padding:12px 0;font-size:.87rem}
+.hours-table td:first-child{font-weight:700;color:var(--ink);width:140px}
+.hours-table td:last-child{color:var(--mid)}
+.cinfo-items{display:flex;flex-direction:column;gap:14px;margin-top:26px}
+.cinfo-item{display:flex;align-items:flex-start;gap:12px}
+.cinfo-icon{width:40px;height:40px;background:var(--warm);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:var(--red3)}
+.cinfo-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--mid);margin-bottom:2px}
+.cinfo-value{font-weight:600;color:var(--ink);font-size:.92rem}
+.cinfo-value a{color:var(--red3)}
+.contact-form{background:var(--off);border-radius:var(--radius);padding:38px 34px;border:1px solid var(--border)}
+.contact-form h3{margin-bottom:5px;color:var(--ink)}
+.contact-form > p{font-size:.86rem;color:var(--mid);margin-bottom:26px}
+.form-group{margin-bottom:16px}
+.form-label{display:block;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--dark);margin-bottom:5px}
+.form-input,.form-select,.form-textarea{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:6px;font-size:.88rem;font-family:'Inter',sans-serif;color:var(--ink);background:var(--white);transition:border-color .2s;outline:none}
+.form-input:focus,.form-select:focus,.form-textarea:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(220,38,38,.1)}
+.form-textarea{min-height:100px;resize:vertical}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr;gap:36px}}
+@media(max-width:480px){.contact-form{padding:24px 18px}.form-row{grid-template-columns:1fr}}
+
+/* FOOTER */
+.footer{background:var(--ink);padding:60px 0 28px}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:44px;margin-bottom:44px}
+.footer-brand-name{font-family:'Raleway',sans-serif;font-weight:900;font-size:1.2rem;color:#fff;margin-bottom:7px}
+.footer-brand-tag{font-size:.8rem;color:rgba(255,255,255,.38);margin-bottom:18px;line-height:1.6}
+.footer-stars{display:flex;gap:2px;color:#fbbf24;margin-bottom:5px}
+.footer-rating{font-size:.78rem;color:rgba(255,255,255,.38)}
+.footer-col-title{font-family:'Raleway',sans-serif;font-size:.76rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#fca5a5;margin-bottom:14px}
+.footer-links{display:flex;flex-direction:column;gap:9px}
+.footer-link{font-size:.83rem;color:rgba(255,255,255,.48);transition:color .15s}
+.footer-link:hover{color:#fca5a5}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:24px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.footer-bottom p{font-size:.76rem;color:rgba(255,255,255,.3)}
+@media(max-width:860px){.footer-top{grid-template-columns:1fr 1fr;gap:28px}}
+@media(max-width:500px){.footer-top{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- SVG SPRITE -->
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.9v2.02z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-oil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 017 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 017-7z"/></symbol>
+  <symbol id="i-brake" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/></symbol>
+  <symbol id="i-engine" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="12" rx="2"/><path d="M7 7V5M11 7V4M15 7V5M19 7V5M3 13h2M19 13h2"/></symbol>
+  <symbol id="i-inspect" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+  <symbol id="i-tire" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="2" x2="12" y2="5"/><line x1="12" y1="19" x2="12" y2="22"/><line x1="4.22" y1="4.22" x2="6.34" y2="6.34"/><line x1="17.66" y1="17.66" x2="19.78" y2="19.78"/><line x1="2" y1="12" x2="5" y2="12"/><line x1="19" y1="12" x2="22" y2="12"/></symbol>
+  <symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></symbol>
+</svg>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <div class="topbar-item">
+          <svg width="13" height="13"><use href="#i-pin"/></svg>
+          1 Herring Pond Rd, Plymouth, MA 02360
+        </div>
+        <div class="topbar-item">
+          <svg width="13" height="13"><use href="#i-clock"/></svg>
+          Open 7 Days &nbsp;|&nbsp; No Appointment Needed
+        </div>
+      </div>
+      <a href="tel:7816891757" class="topbar-cta">
+        <svg width="11" height="11" style="display:inline;vertical-align:middle;margin-right:4px"><use href="#i-phone"/></svg>
+        (781) 689-1757
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <div class="nav-logo-mark">
+          <svg width="20" height="20" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><use href="#i-wrench"/></svg>
+        </div>
+        <div>
+          <div class="nav-logo-name">One Stop Auto Shop</div>
+          <div class="nav-logo-city">Plymouth, MA</div>
+        </div>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#faq" class="nav-link">FAQ</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="tel:7816891757" class="btn btn-primary nav-cta">
+        <svg width="14" height="14"><use href="#i-phone"/></svg>
+        Call Now
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-img"></div>
+  <div class="container" style="width:100%">
+    <div class="hero-content">
+      <div>
+        <div class="hero-badge reveal">
+          <svg width="13" height="13"><use href="#i-pin"/></svg>
+          Plymouth, Massachusetts
+        </div>
+        <h1 class="reveal d1">Plymouth's <span>One Stop</span><br>for Auto Repair</h1>
+        <p class="hero-sub reveal d2">Frank fixes what others can't — and does it at a fair price. No appointment needed, open 7 days a week, and trusted by drivers all across Plymouth and the Cape.</p>
+        <div class="hero-actions reveal d3">
+          <a href="tel:7816891757" class="btn btn-primary">
+            <svg width="15" height="15"><use href="#i-phone"/></svg>
+            Call (781) 689-1757
+          </a>
+          <a href="#contact" class="btn btn-outline">
+            <svg width="15" height="15"><use href="#i-chat"/></svg>
+            Request Callback
+          </a>
+        </div>
+        <div class="hero-trust reveal d4">
+          <div class="hero-trust-item">
+            <svg width="14" height="14"><use href="#i-star"/></svg>
+            4.0 Stars · 45 Reviews
+          </div>
+          <div class="hero-trust-item">
+            <svg width="14" height="14"><use href="#i-clock"/></svg>
+            Open 7 Days a Week
+          </div>
+          <div class="hero-trust-item">
+            <svg width="14" height="14"><use href="#i-shield"/></svg>
+            No Appointment Needed
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card reveal d2">
+        <div class="hero-card-title">
+          <svg width="16" height="16" style="display:inline;vertical-align:middle;margin-right:5px;color:#dc2626"><use href="#i-pin"/></svg>
+          Visit Us Anytime
+        </div>
+        <div class="open-badge">
+          <span class="open-dot"></span>
+          Open Now — Walk-ins Welcome
+        </div>
+        <div class="hci">
+          <div class="hci-icon"><svg width="16" height="16"><use href="#i-pin"/></svg></div>
+          <div>
+            <div class="hci-label">Address</div>
+            <div class="hci-value">1 Herring Pond Rd<br>Plymouth, MA 02360</div>
+          </div>
+        </div>
+        <div class="hci">
+          <div class="hci-icon"><svg width="16" height="16"><use href="#i-clock"/></svg></div>
+          <div>
+            <div class="hci-label">Hours</div>
+            <div class="hci-value">Mon–Wed &amp; Fri: 9 AM – 6:30 PM<br>Thursday: 9 AM – 6 PM<br>Saturday: 9 AM – 5 PM<br>Sunday: 10 AM – 5 PM</div>
+          </div>
+        </div>
+        <div class="hci">
+          <div class="hci-icon"><svg width="16" height="16"><use href="#i-phone"/></svg></div>
+          <div>
+            <div class="hci-label">Phone</div>
+            <div class="hci-value"><a href="tel:7816891757" style="color:#b91c1c">(781) 689-1757</a></div>
+          </div>
+        </div>
+        <div class="hc-div"></div>
+        <div class="hc-stars">
+          <svg width="15" height="15"><use href="#i-star"/></svg>
+          <svg width="15" height="15"><use href="#i-star"/></svg>
+          <svg width="15" height="15"><use href="#i-star"/></svg>
+          <svg width="15" height="15"><use href="#i-star"/></svg>
+          <svg width="15" height="15" style="opacity:.3"><use href="#i-star"/></svg>
+        </div>
+        <div class="hc-rating">4.0 stars · 45 Google reviews</div>
+        <a href="tel:7816891757" class="btn btn-primary" style="width:100%;justify-content:center;padding:13px">
+          <svg width="14" height="14"><use href="#i-phone"/></svg>
+          Call Now
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-item">
+      <div class="stat-number">7</div>
+      <div class="stat-label">Days a Week</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">4.0<svg width="24" height="24" style="display:inline;vertical-align:middle;color:#fff;margin-left:3px"><use href="#i-star"/></svg></div>
+      <div class="stat-label">Google Rating</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">All</div>
+      <div class="stat-label">Makes &amp; Models</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">0</div>
+      <div class="stat-label">Appointment Needed</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="hiw section" id="how">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow">Simple Process</span>
+      <h2 class="reveal">How It Works</h2>
+      <p class="section-sub reveal d1">No appointment, no runaround. Just show up and we'll take care of you.</p>
+    </div>
+    <div class="hiw-grid">
+      <div class="hiw-card reveal">
+        <div class="hiw-num">1</div>
+        <div class="hiw-icon"><svg width="24" height="24"><use href="#i-phone"/></svg></div>
+        <h4>Call or Just Show Up</h4>
+        <p>Call (781) 689-1757 or drive straight to 1 Herring Pond Rd. Walk-ins always welcome, 7 days a week.</p>
+      </div>
+      <div class="hiw-card reveal d1">
+        <div class="hiw-num">2</div>
+        <div class="hiw-icon"><svg width="24" height="24"><use href="#i-inspect"/></svg></div>
+        <h4>Frank Diagnoses It</h4>
+        <p>Frank brings years of hands-on experience to every car. He'll figure out what's wrong quickly and tell you straight.</p>
+      </div>
+      <div class="hiw-card reveal d2">
+        <div class="hiw-num">3</div>
+        <div class="hiw-icon"><svg width="24" height="24"><use href="#i-chat"/></svg></div>
+        <h4>You Approve the Work</h4>
+        <p>We explain everything and give you a fair quote before a single bolt is turned. No surprises on the bill.</p>
+      </div>
+      <div class="hiw-card reveal d3">
+        <div class="hiw-num">4</div>
+        <div class="hiw-icon"><svg width="24" height="24"><use href="#i-shield"/></svg></div>
+        <h4>Back on the Road</h4>
+        <p>Your car comes back fixed, not just patched. Frank does the job right the first time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow">What We Do</span>
+      <h2 class="reveal">Everything Your Car Needs,<br>Under One Roof</h2>
+      <p class="section-sub reveal d1">From quick oil changes to complex engine work — if your car needs it, Frank can fix it.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card reveal">
+        <div class="svc-icon"><svg width="22" height="22"><use href="#i-engine"/></svg></div>
+        <h3>Engine Repair &amp; Diagnostics</h3>
+        <p>Frank is a diagnostic specialist — he finds what others miss and fixes it right.</p>
+        <ul class="svc-list">
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Check engine light diagnosis</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Engine tune-ups &amp; rebuilds</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Head gasket &amp; timing belt</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> All makes &amp; models</li>
+        </ul>
+      </div>
+      <div class="svc-card reveal d1">
+        <div class="svc-icon"><svg width="22" height="22"><use href="#i-brake"/></svg></div>
+        <h3>Brakes &amp; Suspension</h3>
+        <p>Your safety is priority one. Full brake and suspension service done properly.</p>
+        <ul class="svc-list">
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Brake pads, rotors &amp; calipers</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> ABS diagnosis &amp; repair</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Shocks, struts &amp; springs</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Wheel alignment</li>
+        </ul>
+      </div>
+      <div class="svc-card reveal d2">
+        <div class="svc-icon"><svg width="22" height="22"><use href="#i-tire"/></svg></div>
+        <h3>Tires &amp; Wheels</h3>
+        <p>Tire replacement, mounting and balancing — including roadside emergencies on Route 3.</p>
+        <ul class="svc-list">
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Tire mounting &amp; balancing</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Flat repair &amp; replacement</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Nail / puncture repair</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Tire rotation</li>
+        </ul>
+      </div>
+      <div class="svc-card reveal">
+        <div class="svc-icon"><svg width="22" height="22"><use href="#i-oil"/></svg></div>
+        <h3>Oil Changes &amp; Maintenance</h3>
+        <p>Keep your vehicle healthy with routine maintenance done fast and right.</p>
+        <ul class="svc-list">
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Conventional &amp; synthetic oil</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Filter replacements</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Fluid flushes &amp; top-offs</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Lube service</li>
+        </ul>
+      </div>
+      <div class="svc-card reveal d1">
+        <div class="svc-icon"><svg width="22" height="22"><use href="#i-bolt"/></svg></div>
+        <h3>Electrical &amp; AC</h3>
+        <p>Electrical gremlins and dead AC sorted out efficiently by an experienced hand.</p>
+        <ul class="svc-list">
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Battery &amp; alternator service</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Starter replacement</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> AC recharge &amp; compressor</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Wiring &amp; electrical fault repair</li>
+        </ul>
+      </div>
+      <div class="svc-card reveal d2">
+        <div class="svc-icon"><svg width="22" height="22"><use href="#i-inspect"/></svg></div>
+        <h3>MA State Inspections</h3>
+        <p>Certified for Massachusetts annual safety and emissions inspections. Quick and convenient.</p>
+        <ul class="svc-list">
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Annual safety inspection</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> Emissions testing</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> No appointment needed</li>
+          <li><svg width="12" height="12"><use href="#i-check"/></svg> All vehicle types</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-sec" id="why">
+  <div class="container">
+    <div class="why-header">
+      <span class="eyebrow">Why Choose Us</span>
+      <h2 class="reveal">Frank vs. The Other Guys</h2>
+      <p class="reveal d1">What actually separates One Stop Auto Shop from chains and dealerships.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-col why-col-bad reveal rl">
+        <div class="why-col-title">
+          <svg width="18" height="18"><use href="#i-x"/></svg>
+          Chains &amp; Dealerships
+        </div>
+        <div class="why-items">
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-x"/></svg></div>
+            <div class="w-text"><strong>Appointment Only</strong><span>Wait days just to get your car looked at.</span></div>
+          </div>
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-x"/></svg></div>
+            <div class="w-text"><strong>Closed Sundays</strong><span>Life doesn't stop on weekends — but most shops do.</span></div>
+          </div>
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-x"/></svg></div>
+            <div class="w-text"><strong>Inflated Rates</strong><span>You're subsidizing their ads and their lease.</span></div>
+          </div>
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-x"/></svg></div>
+            <div class="w-text"><strong>Rotating Technicians</strong><span>A different face every time — no accountability.</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="why-col why-col-good reveal rr">
+        <div class="why-col-title">
+          <svg width="18" height="18"><use href="#i-check"/></svg>
+          One Stop Auto Shop
+        </div>
+        <div class="why-items">
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="w-text"><strong>No Appointment Needed</strong><span>Walk in any time. Frank will fit you in.</span></div>
+          </div>
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="w-text"><strong>Open Every Day of the Week</strong><span>Monday through Sunday, including evenings on weekdays.</span></div>
+          </div>
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="w-text"><strong>Fair, Honest Pricing</strong><span>"He's the most reasonably priced shop I've dealt with." — James C. Morgan</span></div>
+          </div>
+          <div class="why-item">
+            <div class="w-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="w-text"><strong>Frank Knows Cars</strong><span>A genius in the shop — there's nothing he can't fix.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap rl">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=85" alt="Frank at One Stop Auto Shop" loading="lazy">
+        </div>
+        <div class="about-badge">
+          <div class="about-badge-num">Open<br>7 Days</div>
+          <div class="about-badge-label">Plymouth, MA</div>
+        </div>
+      </div>
+      <div class="rr">
+        <span class="eyebrow">About Frank</span>
+        <h2 style="margin-bottom:14px;text-align:left">The Mechanic Brockton Calls<br>a "Genius in Disguise"</h2>
+        <p class="about-lead">One Stop Auto Shop is Frank's place at 1 Herring Pond Rd in Plymouth. He built his reputation the old-fashioned way — by being the most knowledgeable mechanic around, treating every customer like family, and never cutting corners.</p>
+        <div class="about-checks">
+          <div class="acheck">
+            <div class="acheck-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="acheck-text"><strong>Open 7 Days — Including Sundays</strong><span>10 AM to 5 PM on Sundays. Because car problems don't take the weekend off.</span></div>
+          </div>
+          <div class="acheck">
+            <div class="acheck-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="acheck-text"><strong>No Appointment Needed, Ever</strong><span>Walk in any time during business hours. Frank will take care of you.</span></div>
+          </div>
+          <div class="acheck">
+            <div class="acheck-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="acheck-text"><strong>Treats Customers Like Family</strong><span>Personable, professional, and genuinely invested in keeping your car running right.</span></div>
+          </div>
+          <div class="acheck">
+            <div class="acheck-icon"><svg width="11" height="11"><use href="#i-check"/></svg></div>
+            <div class="acheck-text"><strong>All Makes &amp; Models</strong><span>Domestic, foreign, trucks, SUVs — Frank has seen it all and can fix all of it.</span></div>
+          </div>
+        </div>
+        <a href="tel:7816891757" class="btn btn-dark">
+          <svg width="14" height="14"><use href="#i-phone"/></svg>
+          Call (781) 689-1757
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="reviews-header">
+      <span class="eyebrow">Customer Reviews</span>
+      <h2 class="reveal">What Plymouth Drivers Say</h2>
+      <p class="reveal d1">4.0 stars across 45 Google reviews — real customers, real experiences.</p>
+    </div>
+    <div class="rfeat reveal">
+      <p class="rfeat-text">"Frank is the most knowledgeable mechanic I know. He will never cut corners and is also the most reasonably priced auto shop I've had the pleasure of dealing with. He's professional and personable and treats his customers like family."</p>
+      <div class="rfeat-author">
+        <div class="rfeat-av">JM</div>
+        <div class="rfeat-info">
+          <strong>James C. Morgan</strong>
+          <span>Local Guide · Google Review</span>
+        </div>
+      </div>
+    </div>
+    <div class="reviews-grid">
+      <div class="rev-card reveal">
+        <div class="rev-stars">
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+        </div>
+        <p class="rev-text">"Got a nail in my tire on RT 3 heading to Cape Cod on a Sunday around 5 PM. Googled mechanics and found Frank. He was open, fixed it fast, and had me back on the road. Saved my whole trip."</p>
+        <div class="rev-author">
+          <div class="rev-av">BB</div>
+          <div><div class="rev-name">Brash Balls</div><div class="rev-source">Local Guide · Google Review</div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d1">
+        <div class="rev-stars">
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+        </div>
+        <p class="rev-text">"The mechanic is a genius in disguise — there is nothing the guy can't fix and the price is right. No appointment needed. Always there late nights if you work late. Couldn't ask for more."</p>
+        <div class="rev-author">
+          <div class="rev-av">LR</div>
+          <div><div class="rev-name">Local Customer</div><div class="rev-source">Google Review</div></div>
+        </div>
+      </div>
+      <div class="rev-card reveal d2">
+        <div class="rev-stars">
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13" style="opacity:.3"><use href="#i-star"/></svg>
+        </div>
+        <p class="rev-text">"The staff are friendly and being able to trust your mechanic is essential. Frank is prompt, fair priced, and knows what he's doing. My go-to shop in Plymouth."</p>
+        <div class="rev-author">
+          <div class="rev-av">PK</div>
+          <div><div class="rev-name">Plymouth Customer</div><div class="rev-source">Google Review</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq section" id="faq">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow">FAQ</span>
+      <h2 class="reveal">Common Questions</h2>
+      <p class="section-sub reveal d1">Everything you need to know before stopping by.</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q">Do I need an appointment?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">No appointment needed — ever. Just drive in during business hours and Frank will take a look at your vehicle. For larger jobs, calling ahead can help make sure we have the right parts on hand, but it's never required.</div></div>
+      </div>
+      <div class="faq-item reveal d1">
+        <button class="faq-q">Are you really open on Sundays?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — open Sundays from 10 AM to 5 PM. Car trouble doesn't care about the weekend, and neither do we. We're also open late on weeknights until 6:30 PM so you can stop in before or after work.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">What kinds of cars do you work on?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">All makes and models — domestic and foreign, cars, trucks, SUVs. Frank has worked on everything over the years. If it rolls, he can fix it.</div></div>
+      </div>
+      <div class="faq-item reveal d1">
+        <button class="faq-q">What if I don't know what's wrong with my car?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">That's exactly what Frank is great at — figuring out what others can't. Tell him what you're noticing — a sound, a warning light, how it feels — and he'll run a thorough diagnosis and explain it to you clearly before any work starts.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">Will you contact me before doing work?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">Always. We diagnose first, give you the quote, and wait for your OK. Nothing starts without your approval. If something unexpected comes up mid-repair, we stop and call you right away.</div></div>
+      </div>
+      <div class="faq-item reveal d1">
+        <button class="faq-q">Do you do MA state inspections?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">Yes — we're a certified Massachusetts state inspection station. Walk in any time during business hours, no appointment needed. We'll get your inspection done quickly and get you on your way.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q">What payment methods do you accept?<svg class="faq-chev"><use href="#i-chevron-down"/></svg></button>
+        <div class="faq-a"><div class="faq-a-inner">We accept cash and all major credit and debit cards — Visa, Mastercard, American Express, and Discover.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICE AREA -->
+<section class="service-area section" id="area">
+  <div class="container">
+    <div class="text-center">
+      <span class="eyebrow">Service Area</span>
+      <h2 class="reveal">Serving Plymouth &amp; the South Shore</h2>
+      <p class="section-sub reveal d1">Located at 1 Herring Pond Rd — easy to reach from Plymouth, the Cape, and across the South Shore.</p>
+    </div>
+    <div class="area-grid">
+      <div class="area-map reveal rl">
+        <div class="area-map-bg"></div>
+        <div class="area-map-content">
+          <div class="area-pin-ring"><svg width="26" height="26"><use href="#i-pin"/></svg></div>
+          <div class="area-map-addr">1 Herring Pond Rd</div>
+          <div class="area-map-sub">Plymouth, MA 02360</div>
+          <div style="margin-top:22px">
+            <a href="https://maps.google.com/?q=1+Herring+Pond+Rd+Plymouth+MA+02360" target="_blank" rel="noopener" class="btn btn-primary" style="font-size:.8rem;padding:10px 18px">
+              <svg width="13" height="13"><use href="#i-pin"/></svg>
+              Get Directions
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="area-hoods reveal rr">
+        <div class="area-hood"><span class="area-hood-name">Plymouth</span><span class="area-hood-time">2 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Carver</span><span class="area-hood-time">8 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Wareham</span><span class="area-hood-time">12 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Kingston</span><span class="area-hood-time">10 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Bourne</span><span class="area-hood-time">15 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Duxbury</span><span class="area-hood-time">14 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Sandwich</span><span class="area-hood-time">18 min</span></div>
+        <div class="area-hood"><span class="area-hood-name">Marshfield</span><span class="area-hood-time">16 min</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <h2 class="reveal">Walk Right In — No Appointment Needed</h2>
+    <p class="reveal d1">Frank is here 7 days a week. Just show up and we'll take care of you.</p>
+    <a href="tel:7816891757" class="cta-phone reveal d2">(781) 689-1757</a>
+    <div class="cta-hours reveal d3">
+      Mon–Wed &amp; Fri: 9 AM – 6:30 PM &nbsp;|&nbsp; Thursday: 9 AM – 6 PM<br>
+      Saturday: 9 AM – 5 PM &nbsp;|&nbsp; Sunday: 10 AM – 5 PM
+    </div>
+    <div class="cta-actions reveal d4">
+      <a href="tel:7816891757" class="btn btn-white">
+        <svg width="15" height="15" style="color:var(--red3)"><use href="#i-phone"/></svg>
+        Call Now
+      </a>
+      <a href="#contact" class="btn btn-outline">
+        <svg width="15" height="15"><use href="#i-chat"/></svg>
+        Request Callback
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div>
+        <span class="eyebrow">Hours &amp; Location</span>
+        <h2 class="reveal" style="text-align:left;margin-bottom:4px">Find Us at<br>1 Herring Pond Rd</h2>
+        <table class="hours-table reveal d1">
+          <tr><td>Monday</td><td>9:00 AM – 6:30 PM</td></tr>
+          <tr><td>Tuesday</td><td>9:00 AM – 6:30 PM</td></tr>
+          <tr><td>Wednesday</td><td>9:00 AM – 6:30 PM</td></tr>
+          <tr><td>Thursday</td><td>9:00 AM – 6:00 PM</td></tr>
+          <tr><td>Friday</td><td>9:00 AM – 6:30 PM</td></tr>
+          <tr><td>Saturday</td><td>9:00 AM – 5:00 PM</td></tr>
+          <tr><td>Sunday</td><td>10:00 AM – 5:00 PM</td></tr>
+        </table>
+        <div class="cinfo-items reveal d2">
+          <div class="cinfo-item">
+            <div class="cinfo-icon"><svg width="17" height="17"><use href="#i-pin"/></svg></div>
+            <div>
+              <div class="cinfo-label">Address</div>
+              <div class="cinfo-value">1 Herring Pond Rd, Plymouth, MA 02360<br><a href="https://maps.google.com/?q=1+Herring+Pond+Rd+Plymouth+MA+02360" target="_blank" rel="noopener">Get Directions &rarr;</a></div>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon"><svg width="17" height="17"><use href="#i-phone"/></svg></div>
+            <div>
+              <div class="cinfo-label">Phone</div>
+              <div class="cinfo-value"><a href="tel:7816891757">(781) 689-1757</a></div>
+            </div>
+          </div>
+          <div class="cinfo-item">
+            <div class="cinfo-icon"><svg width="17" height="17"><use href="#i-card"/></svg></div>
+            <div>
+              <div class="cinfo-label">Payment</div>
+              <div class="cinfo-value">Cash · Visa · Mastercard · AmEx · Discover</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal rr">
+        <h3>Request a Callback</h3>
+        <p>Fill this out and we'll call you back within one business hour.</p>
+        <form onsubmit="handleForm(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Your Name</label>
+              <input class="form-input" type="text" placeholder="Jane Smith" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number</label>
+              <input class="form-input" type="tel" placeholder="(781) 555-0100" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Your Vehicle</label>
+            <input class="form-input" type="text" placeholder="e.g. 2019 Toyota RAV4">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Service Needed</label>
+            <select class="form-select">
+              <option value="">Select a service...</option>
+              <option>Oil Change &amp; Maintenance</option>
+              <option>Brakes &amp; Suspension</option>
+              <option>Engine Repair / Diagnostics</option>
+              <option>MA State Inspection</option>
+              <option>Tires &amp; Wheels</option>
+              <option>Electrical / AC</option>
+              <option>Diagnostics / Not Sure</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">What's going on?</label>
+            <textarea class="form-textarea" placeholder="Describe what you're experiencing with your vehicle..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:14px">
+            <svg width="15" height="15"><use href="#i-arrow"/></svg>
+            Send Request
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand-name">One Stop Auto Shop</div>
+        <div class="footer-brand-tag">Plymouth's local auto repair shop at 1 Herring Pond Rd. Open 7 days — no appointment needed.</div>
+        <div class="footer-stars">
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13"><use href="#i-star"/></svg>
+          <svg width="13" height="13" style="opacity:.3"><use href="#i-star"/></svg>
+        </div>
+        <div class="footer-rating">4.0 Stars · 45 Google Reviews</div>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <div class="footer-links">
+          <a href="#services" class="footer-link">Engine Repair</a>
+          <a href="#services" class="footer-link">Brakes &amp; Suspension</a>
+          <a href="#services" class="footer-link">Tires &amp; Wheels</a>
+          <a href="#services" class="footer-link">Oil Changes</a>
+          <a href="#services" class="footer-link">Electrical &amp; AC</a>
+          <a href="#services" class="footer-link">MA State Inspections</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <div class="footer-links">
+          <a href="#how" class="footer-link">How It Works</a>
+          <a href="#about" class="footer-link">About Frank</a>
+          <a href="#reviews" class="footer-link">Reviews</a>
+          <a href="#faq" class="footer-link">FAQ</a>
+          <a href="#area" class="footer-link">Service Area</a>
+          <a href="#contact" class="footer-link">Contact</a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-links">
+          <a href="tel:7816891757" class="footer-link">(781) 689-1757</a>
+          <span class="footer-link" style="cursor:default">1 Herring Pond Rd</span>
+          <span class="footer-link" style="cursor:default">Plymouth, MA 02360</span>
+          <span class="footer-link" style="cursor:default">Mon–Fri: 9 AM – 6:30 PM</span>
+          <span class="footer-link" style="cursor:default">Sat: 9 AM – 5 PM</span>
+          <span class="footer-link" style="cursor:default">Sun: 10 AM – 5 PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 One Stop Auto Shop · 1 Herring Pond Rd, Plymouth, MA 02360 · All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// NAV TOGGLE
+document.getElementById('navToggle').addEventListener('click',function(){
+  document.getElementById('navLinks').classList.toggle('open');
+});
+document.querySelectorAll('.nav-link').forEach(function(l){
+  l.addEventListener('click',function(){document.getElementById('navLinks').classList.remove('open');});
+});
+
+// SCROLL REVEAL
+(function(){
+  var els=document.querySelectorAll('.reveal,.rl,.rr');
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});
+  },{threshold:0.08,rootMargin:'0px 0px -36px 0px'});
+  els.forEach(function(el){io.observe(el);});
+})();
+
+// FAQ
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var item=this.closest('.faq-item');
+    var isOpen=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){
+      i.classList.remove('open');
+      i.querySelector('.faq-a').style.maxHeight='0';
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      var a=item.querySelector('.faq-a');
+      a.style.maxHeight=a.scrollHeight+'px';
+    }
+  });
+});
+
+// FORM
+function handleForm(e){
+  e.preventDefault();
+  var btn=e.target.querySelector('button[type=submit]');
+  btn.textContent='Sending...';
+  btn.disabled=true;
+  setTimeout(function(){
+    btn.textContent="Request Sent — We'll Call You Soon!";
+    btn.style.background='#16a34a';
+    e.target.reset();
+  },1000);
+}
+
+// SMOOTH SCROLL
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){
+    var t=document.querySelector(this.getAttribute('href'));
+    if(t){e.preventDefault();window.scrollTo({top:t.getBoundingClientRect().top+window.pageYOffset-76,behavior:'smooth'});}
+  });
+});
+</script>
+</body>
+</html>
